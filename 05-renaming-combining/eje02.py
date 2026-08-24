@@ -1,0 +1,15 @@
+import pandas as pd
+
+reviews = pd.read_csv("../input/wine-reviews/winemag-data-130k-v2.csv", index_col=0)
+
+from learntools.core import binder; binder.bind(globals())
+from learntools.pandas.renaming_and_combining import *
+print("Setup complete.")
+
+#Set the index name in the dataset to wines.
+reindexed = reviews.rename_axis('wines', axis='rows')
+
+# Check your answer
+#q2.check()
+
+#correct
